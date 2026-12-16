@@ -231,6 +231,7 @@
 - [Any Run](https://any.run/) - An interactive online malware analysis service that allows users to run and analyze malicious files in real time.
 - [Triage](https://tria.ge/) - A cloud-based automated malware analysis platform designed for quick and efficient analysis of suspicious files.
 - [Cuckoo Sandbox](https://cuckoosandbox.org/) - An open-source automated malware analysis system that runs suspicious files in an isolated environment to observe behavior.
+- [BrowserBox](https://browserbox.io) - Commercial self-hosted remote browser isolation platform for inspecting suspicious URLs and PDFs off-endpoint with DLP controls, remote Chrome DevTools, and flipbook session capture.
 
 #### Intrusion Detection / Prevention System (IDS / IPS)
 
