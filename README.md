@@ -166,6 +166,7 @@
 - [OWASP ZAP](https://www.zaproxy.org/) - An open-source web application security scanner that helps find security vulnerabilities in web applications.
 - [Nikto](https://github.com/sullo/nikto) - A web server scanner that performs comprehensive tests against web servers for multiple items, including outdated server software, and vulnerabilities.
 - [Acunetics](https://www.acunetix.com/) - An automated web application security scanner that checks for vulnerabilities like SQL injection, XSS, and more.
+- [es-chromium](https://eyalsec.com/tools/es-chromium) - A free online DOM XSS scanner that shows where data from the URL reaches HTML or script in a page.
 
 #### 3. Gaining Access / Exploitation
 
