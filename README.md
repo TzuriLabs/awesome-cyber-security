@@ -79,6 +79,7 @@
 - [Insider PhD](https://www.youtube.com/@InsiderPhD) - Bug bounty tutorials and tips for beginners in cybersecurity.
 - [With Sandra](https://www.youtube.com/@WithSandra) - Cybersecurity career advice and practical hacking tutorials.
 - [Unix Guy](https://www.youtube.com/@UnixGuy) - Tutorials on Linux, Unix systems, and security.
+- [CSN CyberSecurity News](https://www.youtube.com/@CyberSecurityNewsNetwork/live) - Live 24/7 cybersecurity news: outages, breaches, ransomware claims, CVEs and CISA alerts.
 
 ### CTF Platforms
 
