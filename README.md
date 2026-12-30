@@ -218,6 +218,7 @@
 - [SonarQube](https://www.sonarqube.org/) - An open-source platform that automatically inspects code quality and security vulnerabilities during development.
 - [Semgrep](https://semgrep.dev/) - A fast and customizable static analysis tool for finding security vulnerabilities and enforcing code standards.
 - [ZAP-Cli](https://github.com/Grunny/zap-cli) - A command-line interface for OWASP ZAP that automates web application security scanning and testing.
+- [Dependency Radar](https://github.com/phil-on1407/dependency-radar) - A free, local-first software composition analysis (SCA) scanner that traces vulnerable dependencies back to the direct dependency that pulls them in, available as a desktop app, CLI and editor extension.
 
 ### Network Security
 
