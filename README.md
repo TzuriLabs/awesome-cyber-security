@@ -54,6 +54,7 @@
 - [PwnCollege](https://pwn.college/) - An educational platform offering courses on cybersecurity, with a focus on binary exploitation and advanced topics.
 - [Crackmes](https://crackmes.one/) - A community-driven platform where users can solve reverse engineering challenges (crackmes) to enhance their skills.
 - [Courseiva](https://courseiva.com/) - A free platform with practice questions for security certifications such as Security+ and ISC2 CC, plus browser-based labs including a phishing simulator.
+- [Nex Arc Learning](https://nex-arc-learning.com/comptia/sy0-701-vs-sy0-801) - A free topic-by-topic comparison of CompTIA Security+ SY0-701 and SY0-801, on a site with free and paid practice exams.
 
 ### Books
 
