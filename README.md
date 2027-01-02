@@ -217,6 +217,7 @@
 - [Microsoft Threat Modelling Tool](https://learn.microsoft.com/en-us/security/engineering/threat-modeling-tool) - A tool that helps identify and address security threats early in the software development process by creating threat models.
 - [SonarQube](https://www.sonarqube.org/) - An open-source platform that automatically inspects code quality and security vulnerabilities during development.
 - [Semgrep](https://semgrep.dev/) - A fast and customizable static analysis tool for finding security vulnerabilities and enforcing code standards.
+- [Molosk](https://molosk.com) - Dependency security platform with a 0-100 dependency reputation score, 3D dependency map, local scanner with 84 rules, GitHub PR check, and MCP integration inside the logged-in platform.
 - [ZAP-Cli](https://github.com/Grunny/zap-cli) - A command-line interface for OWASP ZAP that automates web application security scanning and testing.
 
 ### Network Security
